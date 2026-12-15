@@ -1,2 +1,24 @@
-# question-gacha
-A question capsule gacha game with user accounts and custom machines.
+# 无意义100问扭蛋机｜NonsenseGacha
+✨ 一个随机问题扭蛋交互网页
+
+## 项目简介
+无意义100问扭蛋机是一款轻量互动网页应用。以扭蛋机抽选的形式，随机抽取一百个没有标准答案、偏向发散思考的趣味问题。
+问题仅用于松弛思考、即兴自问，不具备对错评判。所有数据保存在浏览器本地，刷新、关闭页面后不会上传至服务器。
+
+适合用来放松、灵感发散、即兴思考，摸鱼真快乐（）
+
+## 功能特性
+- 🎰 扭蛋抽取：点击按钮随机抽取一条问题，模拟扭蛋动画效果
+- 📦 收藏盒：收集抽到的问题，查看待回答内容
+- 📤 导出功能：支持导出收集到的问题记录
+- 🔄 切换扭蛋机主题：更换不同样式扭蛋机
+- 💾 本地存储：数据保存在浏览器 LocalStorage
+- 📱 响应界面：适配网页端展示，视觉采用童话可爱风格
+
+## 技术栈
+- 原生 HTML + CSS + JavaScript
+- 本地存储：LocalStorage
+- 静态托管：GitHub Pages
+
+## 在线预览
+🔗 项目演示地址：[https://1756168337.github.io/question-gacha/](https://1756168337.github.io/question-gacha/)
